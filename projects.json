@@ -1,0 +1,20 @@
+[
+    {
+        "year": "Year 4",
+        "title": "E-commerce Cloud Infrastructure",
+        "description": "An ongoing project investigating different methods of deploying cloud infrastructure for an e-commerce business.",
+        "technologies": "AWS, Terraform, CloudFormation, Docker"
+    },
+    {
+        "year": "Year 3",
+        "title": "FinancialBrokerAI",
+        "description": "Contributed to the development and testing of an AI-powered financial services application during my internship.",
+        "technologies": "React, Python, Firebase, GitHub, Vercel"
+    },
+    {
+        "year": "Year 2",
+        "title": "Electric Vehicle Charging Station System",
+        "description": "A team project developing a website designed to track electric vehicle charging sessions and generate usage reports.",
+        "technologies": "Linux, SQL, MQTT, AWS, Visual Studio"
+    }
+]
